@@ -48,12 +48,8 @@ This project focuses on analyzing dermatology patient data using Microsoft Power
 - Class 1 has the highest patient count, with 112 patients.
 - Itching, scaling and erythema levels are visualized to understand symptom distribution.
 
-## Dashboard Preview
-![Dermatology Dashboard](Dermatology_Dashboard.png)
-
 ## Project Files
 - Dermatology_Data_Analysis.pbix - Power BI dashboard file.
-- Dermatology_Dashboard.png - Dashboard screenshot.
 
 ## Conclusion
 Developed an interactive Power BI dashboard to analyze dermatology patient data and visualize patient demographics, class distribution and symptom severity.
